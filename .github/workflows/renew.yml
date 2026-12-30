@@ -38,7 +38,7 @@ jobs:
         env:
           EMAIL: ${{ secrets.EMAIL }}
           PASSWORD: ${{ secrets.PASSWORD }}
-          TG_BOT_TOKEN: ${{ secrets.TG_NOVA_BOT_TOKEN }}
+          TG_BOT_TOKEN: ${{ secrets.TG_NOVA2_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           PYTHONUTF8: "1"
           PYTHONIOENCODING: "utf-8"
